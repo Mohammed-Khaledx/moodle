@@ -60,3 +60,8 @@ phpcs.xml
 jsconfig.json
 UPGRADING-CURRENT.md
 .phpunit.cache
+
+
+public/local/codechecker
+
+public/admin/tool/pluginskel
